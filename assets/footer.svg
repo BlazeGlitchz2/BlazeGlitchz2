@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-labelledby="title desc">
+  <title id="title">Nile horizon footer</title>
+  <desc id="desc">Arabic proverb خيرُ الناسِ أنفعُهم للناس and English translation: The best of people are those most beneficial to others.</desc>
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="0.6" stop-color="#0F1B28"/>
+      <stop offset="1" stop-color="#122536"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3E0A6"/>
+      <stop offset="0.6" stop-color="#E6C77B"/>
+      <stop offset="1" stop-color="#D4AF37"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B4965" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#0D1117" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="horizonLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D4AF37" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#D4AF37" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#E6C77B" stop-opacity="0.85"/>
+      <stop offset="0.8" stop-color="#D4AF37" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pyrLit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E6C77B" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="pyrShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A6F97" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#1B4965" stop-opacity="0.1"/>
+    </linearGradient>
+    <clipPath id="panelClip">
+      <rect x="0" y="0" width="1200" height="110" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Panel -->
+  <rect x="0.5" y="0.5" width="1199" height="109" rx="16" fill="url(#footerBg)" stroke="#D4AF37" stroke-opacity="0.28" stroke-width="1"/>
+
+  <g clip-path="url(#panelClip)">
+    <!-- Nile horizon -->
+    <path d="M 0 90 C 150 86 300 94 450 90 S 750 86 900 90 S 1120 94 1200 90 L 1200 110 L 0 110 Z" fill="url(#water)"/>
+    <line x1="0" y1="90" x2="1200" y2="90" stroke="url(#horizonLine)" stroke-width="1.2"/>
+
+    <!-- Subtle pyramid silhouettes (left) -->
+    <g stroke="#D4AF37" stroke-opacity="0.25" stroke-width="0.8" stroke-linejoin="round">
+      <polygon points="112,58 60,90 112,90" fill="url(#pyrLit)"/>
+      <polygon points="112,58 112,90 164,90" fill="url(#pyrShade)"/>
+      <polygon points="172,68 138,90 172,90" fill="url(#pyrLit)" opacity="0.85"/>
+      <polygon points="172,68 172,90 206,90" fill="url(#pyrShade)" opacity="0.85"/>
+    </g>
+
+    <!-- Subtle pyramid silhouettes (right) -->
+    <g stroke="#D4AF37" stroke-opacity="0.25" stroke-width="0.8" stroke-linejoin="round">
+      <polygon points="1088,58 1036,90 1088,90" fill="url(#pyrLit)"/>
+      <polygon points="1088,58 1088,90 1140,90" fill="url(#pyrShade)"/>
+      <polygon points="1028,68 994,90 1028,90" fill="url(#pyrLit)" opacity="0.85"/>
+      <polygon points="1028,68 1028,90 1062,90" fill="url(#pyrShade)" opacity="0.85"/>
+    </g>
+
+    <!-- Small 8-point star ornament -->
+    <g transform="translate(600 19)">
+      <line x1="-42" y1="0" x2="-14" y2="0" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="1"/>
+      <line x1="14" y1="0" x2="42" y2="0" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="1"/>
+      <path transform="scale(0.62)" d="M10,0 L3.88,1.61 L7.07,7.07 L1.61,3.88 L0,10 L-1.61,3.88 L-7.07,7.07 L-3.88,1.61 L-10,0 L-3.88,-1.61 L-7.07,-7.07 L-1.61,-3.88 L0,-10 L1.61,-3.88 L7.07,-7.07 L3.88,-1.61 Z" fill="#D4AF37"/>
+    </g>
+
+    <!-- Arabic proverb -->
+    <text x="600" y="52" text-anchor="middle" font-size="24" font-weight="600" fill="url(#goldText)" xml:lang="ar" style="direction:rtl;unicode-bidi:isolate" font-family="'Noto Naskh Arabic','Noto Sans Arabic','Amiri','Segoe UI',Tahoma,Arial,sans-serif">خيرُ الناسِ أنفعُهم للناس</text>
+
+    <!-- English translation -->
+    <text x="600" y="75" text-anchor="middle" font-size="13.5" font-weight="500" letter-spacing="0.35" fill="#C9D9E4" opacity="0.9" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif">The best of people are those most beneficial to others</text>
+  </g>
+</svg>

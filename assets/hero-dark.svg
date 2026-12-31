@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">the.arab.dev — Nile twilight hero</title>
+  <desc id="desc">the.arab.dev handle @BlazeGlitchz2, subtitle أهلاً بيك • Building for MENA, Africa &amp; Open Source, over Giza pyramid silhouettes under a crescent moon and Nile shimmer.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="0.6" stop-color="#0F1A26"/>
+      <stop offset="0.86" stop-color="#14293C"/>
+      <stop offset="1" stop-color="#1B4965"/>
+    </linearGradient>
+    <radialGradient id="horizonGlow" cx="0.55" cy="1" r="0.75">
+      <stop offset="0" stop-color="#2A6F97" stop-opacity="0.4"/>
+      <stop offset="0.5" stop-color="#1B4965" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A6F97"/>
+      <stop offset="0.35" stop-color="#1B4965"/>
+      <stop offset="1" stop-color="#0B1F2E"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3E0A6"/>
+      <stop offset="0.55" stop-color="#E6C77B"/>
+      <stop offset="1" stop-color="#D4AF37"/>
+    </linearGradient>
+    <linearGradient id="goldRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#2A6F97"/>
+    </linearGradient>
+    <linearGradient id="litFacet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E6C77B" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#D4AF37" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#1B4965" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="shadeFacet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B3B54"/>
+      <stop offset="1" stop-color="#0A141E"/>
+    </linearGradient>
+    <linearGradient id="reflFade" x1="0" y1="252" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E6C77B" stop-opacity="0.3"/>
+      <stop offset="0.55" stop-color="#D4AF37" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="moonGold" cx="0.35" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#F7E7B4"/>
+      <stop offset="0.6" stop-color="#E6C77B"/>
+      <stop offset="1" stop-color="#D4AF37"/>
+    </radialGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E6C77B" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#E6C77B" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="moonMask">
+      <rect x="930" y="0" width="150" height="150" fill="#ffffff"/>
+      <circle cx="1026" cy="60" r="28" fill="#000000"/>
+    </mask>
+    <pattern id="starTile" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path transform="translate(22 22)" d="M10,0 L3.88,1.61 L7.07,7.07 L1.61,3.88 L0,10 L-1.61,3.88 L-7.07,7.07 L-3.88,1.61 L-10,0 L-3.88,-1.61 L-7.07,-7.07 L-1.61,-3.88 L0,-10 L1.61,-3.88 L7.07,-7.07 L3.88,-1.61 Z" fill="none" stroke="#D4AF37" stroke-width="0.9"/>
+      <circle cx="22" cy="22" r="1.1" fill="#D4AF37"/>
+    </pattern>
+    <linearGradient id="fadeMaskL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#666666"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="fadeMaskR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#555555"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="cornerMaskL">
+      <rect x="0" y="0" width="260" height="140" fill="url(#fadeMaskL)"/>
+    </mask>
+    <mask id="cornerMaskR">
+      <rect x="930" y="0" width="270" height="130" fill="url(#fadeMaskR)"/>
+    </mask>
+    <clipPath id="riverClip">
+      <rect x="0" y="252" width="1200" height="68"/>
+    </clipPath>
+    <g id="star8" fill="none" stroke="#D4AF37" stroke-width="1.4">
+      <rect x="-48" y="-48" width="96" height="96"/>
+      <rect x="-48" y="-48" width="96" height="96" transform="rotate(45)"/>
+      <circle r="26"/>
+      <circle r="48" stroke-opacity="0.5"/>
+    </g>
+    <style><![CDATA[
+      .tw1 { animation: twinkle 4.2s ease-in-out infinite; }
+      .tw2 { animation: twinkle 5.6s ease-in-out infinite 1.2s; }
+      .tw3 { animation: twinkle 3.6s ease-in-out infinite 0.6s; }
+      .sh1 { animation: drift 7s ease-in-out infinite; }
+      .sh2 { animation: drift 9s ease-in-out infinite 1.4s; }
+      .sh3 { animation: drift 11s ease-in-out infinite 2.6s; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes drift {
+        0%, 100% { transform: translateX(-14px); opacity: 0.55; }
+        50% { transform: translateX(14px); opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .tw1, .tw2, .tw3, .sh1, .sh2, .sh3 { animation: none; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Sky -->
+  <rect x="0" y="0" width="1200" height="320" fill="#0D1117"/>
+  <rect x="0" y="0" width="1200" height="252" fill="url(#sky)"/>
+  <rect x="0" y="0" width="1200" height="252" fill="url(#horizonGlow)"/>
+
+  <!-- Faint Egyptian 8-point star pattern in corners -->
+  <rect x="0" y="0" width="260" height="140" fill="url(#starTile)" mask="url(#cornerMaskL)" opacity="0.7"/>
+  <rect x="930" y="0" width="270" height="130" fill="url(#starTile)" mask="url(#cornerMaskR)" opacity="0.55"/>
+  <use xlink:href="#star8" transform="translate(32 30) scale(1.15)" opacity="0.12"/>
+  <use xlink:href="#star8" transform="translate(1168 30) scale(0.8)" opacity="0.16"/>
+  <use xlink:href="#star8" transform="translate(30 302) scale(0.85)" opacity="0.09"/>
+
+  <!-- Stars -->
+  <g fill="#F5E7C8">
+    <circle class="tw1" cx="330" cy="40" r="1.6" opacity="0.7"/>
+    <circle class="tw2" cx="392" cy="74" r="1.1" opacity="0.6"/>
+    <circle class="tw3" cx="458" cy="36" r="1.8" opacity="0.8"/>
+    <circle class="tw1" cx="520" cy="88" r="1.2" opacity="0.55"/>
+    <circle class="tw2" cx="592" cy="48" r="1.5" opacity="0.7"/>
+    <circle class="tw3" cx="648" cy="92" r="1.1" opacity="0.5"/>
+    <circle class="tw1" cx="702" cy="42" r="1.7" opacity="0.75"/>
+    <circle class="tw2" cx="756" cy="74" r="1.2" opacity="0.55"/>
+    <circle class="tw3" cx="812" cy="34" r="1.4" opacity="0.7"/>
+    <circle class="tw1" cx="866" cy="84" r="1.1" opacity="0.5"/>
+    <circle class="tw2" cx="922" cy="42" r="1.6" opacity="0.7"/>
+    <circle class="tw3" cx="1086" cy="36" r="1.5" opacity="0.7"/>
+    <circle class="tw1" cx="1148" cy="82" r="1.2" opacity="0.55"/>
+    <circle class="tw2" cx="1182" cy="56" r="1" opacity="0.5"/>
+    <circle class="tw3" cx="268" cy="82" r="1.2" opacity="0.55"/>
+  </g>
+
+  <!-- Crescent moon -->
+  <circle cx="1006" cy="74" r="58" fill="url(#moonGlow)"/>
+  <circle cx="1006" cy="74" r="32" fill="url(#moonGold)" mask="url(#moonMask)"/>
+
+  <!-- Giza pyramid silhouettes with lit facets -->
+  <g stroke="#D4AF37" stroke-opacity="0.28" stroke-width="1" stroke-linejoin="round">
+    <!-- second pyramid (behind, left) -->
+    <polygon points="746,150 656,252 746,252" fill="url(#litFacet)" opacity="0.85"/>
+    <polygon points="746,150 746,252 836,252" fill="url(#shadeFacet)"/>
+    <!-- great pyramid (center) -->
+    <polygon points="930,92 786,252 930,252" fill="url(#litFacet)"/>
+    <polygon points="930,92 930,252 1074,252" fill="url(#shadeFacet)"/>
+    <!-- third pyramid (foreground, right) -->
+    <polygon points="1108,176 1038,252 1108,252" fill="url(#litFacet)" opacity="0.9"/>
+    <polygon points="1108,176 1108,252 1178,252" fill="url(#shadeFacet)"/>
+  </g>
+
+  <!-- Nile river -->
+  <rect x="0" y="252" width="1200" height="68" fill="url(#nile)"/>
+  <line x1="0" y1="252" x2="1200" y2="252" stroke="#E6C77B" stroke-opacity="0.38" stroke-width="1"/>
+
+  <!-- Pyramid reflections -->
+  <g clip-path="url(#riverClip)">
+    <polygon points="656,252 836,252 746,402" fill="url(#reflFade)" opacity="0.7"/>
+    <polygon points="786,252 1074,252 930,410" fill="url(#reflFade)" opacity="0.85"/>
+    <polygon points="1038,252 1178,252 1108,390" fill="url(#reflFade)" opacity="0.7"/>
+  </g>
+
+  <!-- Animated river shimmer -->
+  <g clip-path="url(#riverClip)">
+    <g class="sh1" fill="#E6C77B">
+      <rect x="760" y="266" width="150" height="2.5" rx="1.25" opacity="0.38"/>
+      <rect x="690" y="296" width="110" height="2" rx="1" opacity="0.22"/>
+      <rect x="80" y="274" width="170" height="2.5" rx="1.25" opacity="0.2"/>
+    </g>
+    <g class="sh2" fill="#8FC4E0">
+      <rect x="856" y="281" width="190" height="2.5" rx="1.25" opacity="0.3"/>
+      <rect x="960" y="306" width="140" height="2" rx="1" opacity="0.22"/>
+      <rect x="400" y="290" width="130" height="2" rx="1" opacity="0.18"/>
+    </g>
+    <g class="sh3" fill="#E6C77B">
+      <rect x="990" y="272" width="90" height="2" rx="1" opacity="0.36"/>
+      <rect x="1030" y="296" width="60" height="2" rx="1" opacity="0.3"/>
+      <rect x="220" y="304" width="150" height="2" rx="1" opacity="0.16"/>
+      <rect x="560" y="264" width="120" height="2" rx="1" opacity="0.18"/>
+    </g>
+    <g fill="#2A6F97" opacity="0.45">
+      <rect x="40" y="282" width="120" height="1.5" rx="0.75"/>
+      <rect x="300" y="270" width="90" height="1.5" rx="0.75"/>
+      <rect x="620" y="308" width="160" height="1.5" rx="0.75"/>
+      <rect x="870" y="290" width="80" height="1.5" rx="0.75"/>
+    </g>
+  </g>
+
+  <!-- Typography -->
+  <g font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+    <rect x="76" y="82" width="56" height="3" rx="1.5" fill="url(#goldRule)"/>
+    <text x="76" y="146" font-size="72" font-weight="800" letter-spacing="-1.5" fill="url(#goldText)">the.arab.dev</text>
+    <text x="76" y="191" font-size="21" font-weight="500" fill="#C9D9E4" style="direction:ltr">
+      <tspan style="direction:rtl;unicode-bidi:isolate" xml:lang="ar" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-weight="600" fill="#E6C77B">أهلاً بيك</tspan>
+      <tspan fill="#D4AF37"> • </tspan>
+      <tspan>Building for MENA, Africa &amp; Open Source</tspan>
+    </text>
+    <text x="76" y="232" font-size="18.5" font-weight="500" letter-spacing="0.6" fill="#E6C77B" opacity="0.88" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">@BlazeGlitchz2</text>
+  </g>
+</svg>

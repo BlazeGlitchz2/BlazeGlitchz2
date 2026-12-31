@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">BlazeGlitchz2 Open-Source Showcase</title>
+  <desc id="desc">9 merged external pull requests, 29 active open external pull requests, 35 public repositories. Focus: AI Agents, Security, Dev Tools, MENA and Africa.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF4E4"/>
+      <stop offset="0.5" stop-color="#F3E6CB"/>
+      <stop offset="1" stop-color="#E9D6B0"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#B5821F" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#B5821F" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#B5821F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A6751A" stop-opacity="0.05"/>
+      <stop offset="0.2" stop-color="#A6751A" stop-opacity="0.85"/>
+      <stop offset="0.8" stop-color="#A6751A" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#A6751A" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="numLapis" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B3A72"/>
+      <stop offset="0.6" stop-color="#102A5C"/>
+      <stop offset="1" stop-color="#0A1B3D"/>
+    </linearGradient>
+    <pattern id="frieze" width="28" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 5 L7 0 L14 5 L7 10 Z" fill="none" stroke="#9C6E17" stroke-width="1" opacity="0.45"/>
+      <circle cx="21" cy="5" r="1.4" fill="#9C6E17" opacity="0.45"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="220" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="220" fill="url(#bg)"/>
+
+    <!-- Egyptian sun disk halo -->
+    <circle cx="1088" cy="46" r="150" fill="url(#sunGlow)"/>
+    <g opacity="0.24" fill="none" stroke="#9C6E17">
+      <circle cx="1088" cy="46" r="74" stroke-width="1.2"/>
+      <circle cx="1088" cy="46" r="64" stroke-width="0.8" stroke-dasharray="2 6"/>
+      <circle cx="1088" cy="46" r="92" stroke-width="0.8"/>
+    </g>
+
+    <!-- Faint Giza pyramids + dune line -->
+    <g opacity="0.9">
+      <polygon points="892,220 985,132 1078,220" fill="#9C6E17" opacity="0.13"/>
+      <polygon points="985,220 1048,158 1120,220" fill="#9C6E17" opacity="0.10"/>
+      <polygon points="985,220 1040,164 1000,220" fill="#3A2A10" opacity="0.10"/>
+      <path d="M760 220 C 860 196, 960 210, 1040 186 C 1100 168, 1150 180, 1200 166 L1200 220 Z" fill="#9C6E17" opacity="0.10"/>
+      <path d="M760 220 C 860 200, 960 214, 1040 192 C 1100 174, 1150 186, 1200 172" fill="none" stroke="#9C6E17" stroke-width="1" opacity="0.32"/>
+    </g>
+
+    <!-- Top / bottom Egyptian frieze bands -->
+    <rect x="0" y="0" width="1200" height="9" fill="url(#frieze)" opacity="0.6"/>
+    <rect x="0" y="211" width="1200" height="9" fill="url(#frieze)" opacity="0.5"/>
+
+    <!-- Frame -->
+    <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="17.25" fill="none" stroke="#A6751A" stroke-width="1.5" opacity="0.85"/>
+    <rect x="6" y="6" width="1188" height="208" rx="13" fill="none" stroke="#8C6114" stroke-width="0.6" opacity="0.35"/>
+
+    <!-- Corner brackets -->
+    <g fill="none" stroke="#A6751A" stroke-width="2" stroke-linecap="round" opacity="0.9">
+      <path d="M18 42 L18 18 L42 18"/>
+      <path d="M1158 18 L1182 18 L1182 42"/>
+      <path d="M18 178 L18 202 L42 202"/>
+      <path d="M1158 202 L1182 202 L1182 178"/>
+    </g>
+
+    <!-- Left identity block -->
+    <rect x="42" y="40" width="3" height="140" rx="1.5" fill="#A6751A"/>
+    <text x="60" y="56" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="3.2" fill="#8C6114">OPEN-SOURCE SHOWCASE</text>
+    <text x="60" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" fill="#0F2550" letter-spacing="0.3">BlazeGlitchz2</text>
+    <text x="60" y="119" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#4C5D7A" letter-spacing="0.2">the.arab.dev · Egyptian-Arab developer</text>
+
+    <!-- Focus pill -->
+    <rect x="60" y="138" width="348" height="34" rx="17" fill="#102A5C" fill-opacity="0.06" stroke="#A6751A" stroke-opacity="0.7" stroke-width="1"/>
+    <circle cx="78" cy="155" r="3" fill="#A6751A"/>
+    <text x="90" y="159.5" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" letter-spacing="0.2" fill="#17315F">AI Agents • Security • Dev Tools • MENA &amp; Africa</text>
+
+    <!-- Vertical divider -->
+    <line x1="422" y1="34" x2="422" y2="186" stroke="#A6751A" stroke-opacity="0.55" stroke-width="1"/>
+
+    <!-- Stat 1: Merged -->
+    <g>
+      <text x="452" y="64" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.9" fill="#8C6114">MERGED EXTERNAL PRs</text>
+      <text x="452" y="124" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" fill="url(#numLapis)">9</text>
+      <line x1="452" y1="136" x2="492" y2="136" stroke="#A6751A" stroke-width="2"/>
+      <text x="452" y="158" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4E5F7C">orval ×5 · edgartools ×2</text>
+      <text x="452" y="175" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4E5F7C">Auryn ×1 · Hono Middleware ×1</text>
+    </g>
+
+    <line x1="676" y1="46" x2="676" y2="174" stroke="#A6751A" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Stat 2: Active open -->
+    <g>
+      <text x="704" y="64" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.9" fill="#8C6114">ACTIVE OPEN EXTERNAL PRs</text>
+      <text x="704" y="124" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" fill="url(#numLapis)">29</text>
+      <line x1="704" y1="136" x2="744" y2="136" stroke="#A6751A" stroke-width="2"/>
+      <text x="704" y="158" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4E5F7C">Security · Authz · SSRF · CSRF · PII</text>
+      <text x="704" y="175" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4E5F7C">OpenSSF · TanStack · GraphQL · Agents</text>
+    </g>
+
+    <line x1="958" y1="46" x2="958" y2="174" stroke="#A6751A" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Stat 3: Public repos -->
+    <g>
+      <text x="986" y="64" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.9" fill="#8C6114">PUBLIC REPOSITORIES</text>
+      <text x="986" y="124" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" fill="url(#numLapis)">35</text>
+      <line x1="986" y1="136" x2="1026" y2="136" stroke="#A6751A" stroke-width="2"/>
+      <text x="986" y="158" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4E5F7C">qalam · Cryonex-movie</text>
+      <text x="986" y="175" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4E5F7C">cryonex-appv2 · khatm · forma3d</text>
+    </g>
+
+    <!-- Bottom gold rule with lotus node -->
+    <line x1="60" y1="197" x2="1140" y2="197" stroke="url(#goldLine)" stroke-width="1"/>
+    <path d="M600 191 L607 197 L600 203 L593 197 Z" fill="#A6751A" opacity="0.95"/>
+    <circle cx="600" cy="197" r="1.6" fill="#F3E6CB"/>
+  </g>
+</svg>

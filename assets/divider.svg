@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="Decorative gold and lapis Egyptian star and chevron divider">
+  <title>Gold and lapis geometric divider</title>
+  <defs>
+    <linearGradient id="lineLeft" x1="28" y1="0" x2="574" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D4AF37" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#D4AF37" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2A6F97" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="lineRight" x1="626" y1="0" x2="1172" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2A6F97" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#D4AF37" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Horizontal rules -->
+  <line x1="28" y1="14" x2="574" y2="14" stroke="url(#lineLeft)" stroke-width="1.2"/>
+  <line x1="626" y1="14" x2="1172" y2="14" stroke="url(#lineRight)" stroke-width="1.2"/>
+
+  <!-- Lapis diamond accents -->
+  <rect x="-2.6" y="-2.6" width="5.2" height="5.2" transform="translate(470 14) rotate(45)" fill="#1B4965"/>
+  <rect x="-2.6" y="-2.6" width="5.2" height="5.2" transform="translate(730 14) rotate(45)" fill="#1B4965"/>
+  <rect x="-1.8" y="-1.8" width="3.6" height="3.6" transform="translate(86 14) rotate(45)" fill="#D4AF37"/>
+  <rect x="-1.8" y="-1.8" width="3.6" height="3.6" transform="translate(1114 14) rotate(45)" fill="#D4AF37"/>
+
+  <!-- Chevrons flanking the center star -->
+  <g fill="none" stroke="#D4AF37" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 548 8 L 554 14 L 548 20" opacity="0.95"/>
+    <path d="M 537 8 L 543 14 L 537 20" opacity="0.6"/>
+    <path d="M 526 8 L 532 14 L 526 20" opacity="0.32"/>
+    <path d="M 652 8 L 646 14 L 652 20" opacity="0.95"/>
+    <path d="M 663 8 L 657 14 L 663 20" opacity="0.6"/>
+    <path d="M 674 8 L 668 14 L 674 20" opacity="0.32"/>
+  </g>
+
+  <!-- Center 8-point Egyptian star -->
+  <g transform="translate(600 14)">
+    <rect x="-12.7" y="-12.7" width="25.4" height="25.4" transform="rotate(45)" fill="none" stroke="#2A6F97" stroke-width="1.2"/>
+    <path transform="scale(0.84)" d="M10,0 L3.88,1.61 L7.07,7.07 L1.61,3.88 L0,10 L-1.61,3.88 L-7.07,7.07 L-3.88,1.61 L-10,0 L-3.88,-1.61 L-7.07,-7.07 L-1.61,-3.88 L0,-10 L1.61,-3.88 L7.07,-7.07 L3.88,-1.61 Z" fill="#D4AF37"/>
+    <circle r="1.7" fill="#1B4965"/>
+  </g>
+</svg>
