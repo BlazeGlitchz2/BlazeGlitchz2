@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://github.com/BlazeGlitchz2"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-BlazeGlitchz2-1B4965?style=flat-square&logo=github&logoColor=E9B94F" /></a>
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3ABlazeGlitchz2"><img alt="Open pull requests" src="https://img.shields.io/badge/Open_PRs-27_across_10_repos-1B4965?style=flat-square&logo=gitpullrequest&logoColor=E9B94F" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3ABlazeGlitchz2"><img alt="Open pull requests" src="https://img.shields.io/badge/Open_PRs-28_across_11_repos-1B4965?style=flat-square&logo=gitpullrequest&logoColor=E9B94F" /></a>
   <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ABlazeGlitchz2"><img alt="Merged external pull requests" src="https://img.shields.io/badge/Merged_external_PRs-14-E9B94F?style=flat-square&logo=gitmerge&logoColor=07122B" /></a>
 </p>
 
@@ -47,7 +47,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BlazeGlitchz2/BlazeGlitchz2/main/assets/oss-card-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BlazeGlitchz2/BlazeGlitchz2/main/assets/oss-card-light.svg" />
-    <img src="https://raw.githubusercontent.com/BlazeGlitchz2/BlazeGlitchz2/main/assets/oss-card-dark.svg" alt="Open-source showcase: 14 merged external pull requests, 27 active open external pull requests, 36 public repositories" width="100%" />
+    <img src="https://raw.githubusercontent.com/BlazeGlitchz2/BlazeGlitchz2/main/assets/oss-card-dark.svg" alt="Open-source showcase: 14 merged external pull requests, 28 active open external pull requests, 36 public repositories" width="100%" />
   </picture>
 </p>
 
@@ -63,7 +63,7 @@
 | **[apmantza/pi-lens](https://github.com/apmantza/pi-lens)** | 1 | [#6813](https://github.com/apmantza/pi-lens/pull/6813) `paths`: route private extension checks through `file-kinds` |
 | **[honojs/middleware](https://github.com/honojs/middleware)** | 1 | [#2425](https://github.com/honojs/middleware/pull/2425) `zod-openapi`: infer response types for numeric enum status keys |
 
-### In Review — 27 open PRs across 10 repositories
+### In Review — 28 open PRs across 11 repositories
 
 | Repository | Open | Focus |
 |---|---|---|
@@ -71,6 +71,7 @@
 | **[strawberry-graphql/strawberry](https://github.com/strawberry-graphql/strawberry/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 3 | Value-based DataLoader cache interface, federation entity representation coercion, reject subscriptions over plain HTTP |
 | **[TanStack/form](https://github.com/TanStack/form/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 3 | Normalize form-only global validation errors, svelte-form store bump, clear form-level `onBlur` errors on field change |
 | **[ossf/cve-bin-tool](https://github.com/ossf/cve-bin-tool/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Decode packed `xmlParserVersion` and ignore ABI soname |
+| **[orval-labs/orval](https://github.com/orval-labs/orval/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Preserve Angular `AbortSignal` and drop unused mutator `request` option |
 | **[LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 2 | Verify release assets on redispatch and PyPI on early exits, bind login/register password storage to the active session |
 | **[vuejs/router](https://github.com/vuejs/router/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Skip `JSON.parse` when a sessionStorage entry is missing |
 | **[UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Seal remote MCP session handles across worker replacements |
