@@ -7,7 +7,7 @@ Reference data for the profile showcase. Every PR below was checked directly aga
 | Stat | Value | Breakdown |
 |---|---|---|
 | Merged External PRs | **14** | orval-labs/orval ×6 · dgunning/edgartools ×2 · FalkorDB/Auryn ×2 · TanStack/virtual ×1 · ossf/cve-bin-tool ×1 · apmantza/pi-lens ×1 · honojs/middleware ×1 |
-| Active Open External PRs | **28** | across 11 external repositories (see breakdown below) |
+| Active Open External PRs | **32** | across 14 external repositories (see breakdown below) |
 | Public Repositories | **36** | excluding the profile README repo (`BlazeGlitchz2/BlazeGlitchz2`); GitHub API `public_repos` returns 37 including it |
 | Focus | — | AI Agents · Security · Dev Tools · MENA & Africa |
 
@@ -40,7 +40,7 @@ Reference data for the profile showcase. Every PR below was checked directly aga
 - **apmantza/pi-lens** — 1 (`#6813`)
 - **honojs/middleware** — 1 (`#2425`)
 
-## Active Open External PRs (28)
+## Active Open External PRs (32)
 
 Open pull requests authored by `BlazeGlitchz2` in third-party repositories, grouped by repository. Themes: security, authorization, SSRF, CSRF, PII redaction, OpenSSF, TanStack, GraphQL, and AI agent tooling.
 
@@ -51,14 +51,17 @@ Open pull requests authored by `BlazeGlitchz2` in third-party repositories, grou
 | TanStack/form | 3 | Normalize form-only global validation errors; svelte-form store bump; clear form-level onBlur errors on field change |
 | LearningCircuit/local-deep-research | 2 | Verify release assets on redispatch and PyPI on early exits; bind login/register password storage to active session |
 | ossf/cve-bin-tool | 1 | Decode packed xmlParserVersion and ignore ABI soname |
-| orval-labs/orval | 1 | Preserve Angular `AbortSignal` and drop unused mutator `request` option |
+| orval-labs/orval | 2 | Preserve Angular `AbortSignal` and drop unused mutator `request` option; render string `propertyNames` as Zod record key schema |
+| FalkorDB/Auryn | 1 | Resolve C#, Java, and Kotlin base types by generic arity |
+| dgunning/edgartools | 1 | Exclude run-together schedule totals in BDC `PortfolioInvestments` |
+| apmantza/pi-lens | 1 | Demote missing tsconfig `extends` follow-on errors |
 | vuejs/router | 1 | Skip `JSON.parse` when sessionStorage entry is missing |
 | UsefulSoftwareCo/executor | 1 | Seal remote MCP session handles across worker replacements |
 | githubnext/pdd-kit | 1 | Add `--format json` and `--json-out` receipt summary to trust-gate |
 | sgasser/pasteguard | 1 | Keep UTF-16 surrogate pairs intact in streamed tool JSON (Anthropic) |
 | pgjones/hypercorn | 1 | Refuse excess HTTP/2 concurrent streams instead of closing connection |
 
-**Total open external PRs:** 13 + 3 + 3 + 2 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = **28 across 11 external repositories.**
+**Total open external PRs:** 13 + 3 + 3 + 2 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = **28 across 14 external repositories.**
 
 Additional open PRs exist in owned repositories (`BlazeGlitchz2/rankgun-v3` ×3, `BlazeGlitchz2/cryonex-appv2` ×2, `BlazeGlitchz2/cryonex-workspace` ×1, `BlazeGlitchz2/roblox-rank-racer` ×1) and are excluded from the external count.
 
