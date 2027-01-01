@@ -58,9 +58,9 @@ Open pull requests authored by `BlazeGlitchz2` in third-party repositories, grou
 | sgasser/pasteguard | 1 | Keep UTF-16 surrogate pairs intact in streamed tool JSON (Anthropic) |
 | pgjones/hypercorn | 1 | Refuse excess HTTP/2 concurrent streams instead of closing connection |
 
-**Total open external PRs:** 13 + 3 + 3 + 2 + 1 + 1 + 1 + 1 + 1 + 1 = **27 across 11 external repositories.**
+**Total open external PRs:** 13 + 3 + 3 + 2 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = **28 across 11 external repositories.**
 
-Additional open PRs exist in owned repositories (`BlazeGlitchz2/rankgun-v3` ×3, `BlazeGlitchz2/cryonex-appv2` ×2) and are excluded from the external count.
+Additional open PRs exist in owned repositories (`BlazeGlitchz2/rankgun-v3` ×3, `BlazeGlitchz2/cryonex-appv2` ×2, `BlazeGlitchz2/cryonex-workspace` ×1, `BlazeGlitchz2/roblox-rank-racer` ×1) and are excluded from the external count.
 
 ## Flagship Owned Repositories
 
