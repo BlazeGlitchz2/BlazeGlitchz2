@@ -19,8 +19,8 @@
 
 <p align="center">
   <a href="https://github.com/BlazeGlitchz2"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-BlazeGlitchz2-1B4965?style=flat-square&logo=github&logoColor=E9B94F" /></a>
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3ABlazeGlitchz2"><img alt="Open pull requests" src="https://img.shields.io/badge/Open_PRs-29_across_11_repos-1B4965?style=flat-square&logo=gitpullrequest&logoColor=E9B94F" /></a>
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ABlazeGlitchz2"><img alt="Merged external pull requests" src="https://img.shields.io/badge/Merged_external_PRs-9-E9B94F?style=flat-square&logo=gitmerge&logoColor=07122B" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3ABlazeGlitchz2"><img alt="Open pull requests" src="https://img.shields.io/badge/Open_PRs-27_across_10_repos-1B4965?style=flat-square&logo=gitpullrequest&logoColor=E9B94F" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ABlazeGlitchz2"><img alt="Merged external pull requests" src="https://img.shields.io/badge/Merged_external_PRs-14-E9B94F?style=flat-square&logo=gitmerge&logoColor=07122B" /></a>
 </p>
 
 <p align="center">
@@ -47,29 +47,31 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BlazeGlitchz2/BlazeGlitchz2/main/assets/oss-card-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BlazeGlitchz2/BlazeGlitchz2/main/assets/oss-card-light.svg" />
-    <img src="https://raw.githubusercontent.com/BlazeGlitchz2/BlazeGlitchz2/main/assets/oss-card-dark.svg" alt="Open-source showcase: 9 merged external pull requests, 29 active open external pull requests, 35 public repositories" width="100%" />
+    <img src="https://raw.githubusercontent.com/BlazeGlitchz2/BlazeGlitchz2/main/assets/oss-card-dark.svg" alt="Open-source showcase: 14 merged external pull requests, 27 active open external pull requests, 36 public repositories" width="100%" />
   </picture>
 </p>
 
-### Merged PRs — 9
+### Merged PRs — 14
 
 | Repository | Merged | What landed |
 |---|---|---|
-| **[orval-labs/orval](https://github.com/orval-labs/orval)** | 5 | [#5190](https://github.com/orval-labs/orval/pull/5190) `fetch`: omit `Content-Type` for omitted optional JSON body · [#5105](https://github.com/orval-labs/orval/pull/5105) `angular`: avoid helper name collisions with imported bindings · [#5090](https://github.com/orval-labs/orval/pull/5090) `ndjson`: support `itemSchema` on streaming media types · [#5075](https://github.com/orval-labs/orval/pull/5075) `core`: guard binary fields from referenced schemas in url-encoded bodies · [#4957](https://github.com/orval-labs/orval/pull/4957) `angular`: pass `responseType: text` to custom mutators |
+| **[orval-labs/orval](https://github.com/orval-labs/orval)** | 6 | [#5198](https://github.com/orval-labs/orval/pull/5198) `zod`: merge renamed `allOf` objects with open parts · [#5190](https://github.com/orval-labs/orval/pull/5190) `fetch`: omit `Content-Type` for omitted optional JSON body · [#5105](https://github.com/orval-labs/orval/pull/5105) `angular`: avoid helper name collisions · [#5090](https://github.com/orval-labs/orval/pull/5090) `core`: support `itemSchema` on ndjson streams · [#5075](https://github.com/orval-labs/orval/pull/5075) `core`: guard binary fields from referenced schemas in url-encoded bodies · [#4957](https://github.com/orval-labs/orval/pull/4957) `angular`: pass `responseType: text` to custom mutators |
 | **[dgunning/edgartools](https://github.com/dgunning/edgartools)** | 2 | [#2293](https://github.com/dgunning/edgartools/pull/2293) `13f`: avoid truncating leading digits when a value starts left of the `<C>` marker · [#2273](https://github.com/dgunning/edgartools/pull/2273) `proxy`: pair multi-PEO names and compensation by `IndividualAxis` |
-| **[FalkorDB/Auryn](https://github.com/FalkorDB/Auryn)** | 1 | [#1427](https://github.com/FalkorDB/Auryn/pull/1427) `git-source`: support SHA-256 repositories via git plumbing |
+| **[FalkorDB/Auryn](https://github.com/FalkorDB/Auryn)** | 2 | [#1461](https://github.com/FalkorDB/Auryn/pull/1461) `sha256`: handle 64-char commit ids in impact, `_graph_at`, and git-info · [#1427](https://github.com/FalkorDB/Auryn/pull/1427) `git-source`: support SHA-256 repositories via git plumbing |
+| **[TanStack/virtual](https://github.com/TanStack/virtual)** | 1 | [#1513](https://github.com/TanStack/virtual/pull/1513) `virtual-core`: handle silent DOM-move resets for `anchorTo: 'end'` |
+| **[ossf/cve-bin-tool](https://github.com/ossf/cve-bin-tool)** | 1 | [#6933](https://github.com/ossf/cve-bin-tool/pull/6933) `input_engine`: preserve triage fields from blank later rows |
+| **[apmantza/pi-lens](https://github.com/apmantza/pi-lens)** | 1 | [#6813](https://github.com/apmantza/pi-lens/pull/6813) `paths`: route private extension checks through `file-kinds` |
 | **[honojs/middleware](https://github.com/honojs/middleware)** | 1 | [#2425](https://github.com/honojs/middleware/pull/2425) `zod-openapi`: infer response types for numeric enum status keys |
 
-### In Review — 29 open PRs across 11 repositories
+### In Review — 27 open PRs across 10 repositories
 
 | Repository | Open | Focus |
 |---|---|---|
 | **[BuilderIO/agent-native](https://github.com/BuilderIO/agent-native/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 13 | Email redaction in public shares, symlink escape blocking, private upload URL blocking, cross-origin password sign-in rejection, CRM scope enforcement, scheduling ownership checks |
 | **[strawberry-graphql/strawberry](https://github.com/strawberry-graphql/strawberry/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 3 | Value-based DataLoader cache interface, federation entity representation coercion, reject subscriptions over plain HTTP |
 | **[TanStack/form](https://github.com/TanStack/form/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 3 | Normalize form-only global validation errors, svelte-form store bump, clear form-level `onBlur` errors on field change |
-| **[ossf/cve-bin-tool](https://github.com/ossf/cve-bin-tool/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 2 | Preserve triage fields from blank later rows, decode packed `xmlParserVersion` and ignore ABI soname |
+| **[ossf/cve-bin-tool](https://github.com/ossf/cve-bin-tool/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Decode packed `xmlParserVersion` and ignore ABI soname |
 | **[LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 2 | Verify release assets on redispatch and PyPI on early exits, bind login/register password storage to the active session |
-| **[TanStack/virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Handle silent DOM-move resets for `anchorTo: 'end'` |
 | **[vuejs/router](https://github.com/vuejs/router/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Skip `JSON.parse` when a sessionStorage entry is missing |
 | **[UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Seal remote MCP session handles across worker replacements |
 | **[githubnext/pdd-kit](https://github.com/githubnext/pdd-kit/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Add `--format json` and `--json-out` receipt summary to trust-gate |
