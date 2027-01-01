@@ -7,8 +7,8 @@ Reference data for the profile showcase. Every PR below was checked directly aga
 | Stat | Value | Breakdown |
 |---|---|---|
 | Merged External PRs | **15** | orval-labs/orval ×7 · dgunning/edgartools ×2 · FalkorDB/Auryn ×2 · TanStack/virtual ×1 · ossf/cve-bin-tool ×1 · apmantza/pi-lens ×1 · honojs/middleware ×1 |
-| Active Open External PRs | **31** | across 14 external repositories (see breakdown below) |
-| Public Repositories | **36** | excluding the profile README repo (`BlazeGlitchz2/BlazeGlitchz2`); GitHub API `public_repos` returns 37 including it |
+| Active Open External PRs | **32** | across 14 external repositories (see breakdown below) |
+| Public Repositories | **38** | excluding the profile README repo (`BlazeGlitchz2/BlazeGlitchz2`); GitHub API `public_repos` returns 39 including it |
 | Focus | — | AI Agents · Security · Dev Tools · MENA & Africa |
 
 ## Merged External PRs (15)
@@ -41,7 +41,7 @@ Reference data for the profile showcase. Every PR below was checked directly aga
 - **apmantza/pi-lens** — 1 (`#6813`)
 - **honojs/middleware** — 1 (`#2425`)
 
-## Active Open External PRs (31)
+## Active Open External PRs (32)
 
 Open pull requests authored by `BlazeGlitchz2` in third-party repositories, grouped by repository. Themes: security, authorization, SSRF, CSRF, PII redaction, OpenSSF, TanStack, GraphQL, and AI agent tooling.
 
@@ -49,20 +49,20 @@ Open pull requests authored by `BlazeGlitchz2` in third-party repositories, grou
 |---|---|---|
 | BuilderIO/agent-native | 13 | Reviewer email redaction in public shares; symlink escape blocking in ACP workspace; private file-upload URL blocking; cross-origin password sign-in rejection; CRM connection scope enforcement; scheduling ownership checks; observability trace sharing; resource-action-access docs |
 | strawberry-graphql/strawberry | 3 | Value-based DataLoader cache interface for Redis/external caches; federation entity representation coercion; reject subscriptions over plain HTTP |
-| TanStack/form | 3 | Normalize form-only global validation errors; svelte-form store bump; clear form-level onBlur errors on field change |
+| TanStack/form | 3 | Normalize form-only global validation errors; svelte-form store bump; clear stale sync `onBlur` errors on field change |
 | LearningCircuit/local-deep-research | 2 | Verify release assets on redispatch and PyPI on early exits; bind login/register password storage to active session |
+| pgjones/hypercorn | 2 | Refuse excess HTTP/2 concurrent streams instead of closing connection; avoid crash when cancelled or reset HTTP/3 stream closes |
 | ossf/cve-bin-tool | 1 | Decode packed xmlParserVersion and ignore ABI soname |
-| orval-labs/orval | 1 | Preserve Angular `AbortSignal` and drop unused mutator `request` option |
+| orval-labs/orval | 1 | Prevent exponential blowup on cyclic and diamond `allOf` schemas in `mock` and `zod` |
 | FalkorDB/Auryn | 1 | Resolve C#, Java, and Kotlin base types by generic arity |
 | dgunning/edgartools | 1 | Exclude run-together schedule totals in BDC `PortfolioInvestments` |
-| apmantza/pi-lens | 1 | Demote missing tsconfig `extends` follow-on errors |
+| rsuite/rsuite | 1 | Pass `undefined` to dynamic bottom range shortcuts for incomplete or invalid arrays |
 | vuejs/router | 1 | Skip `JSON.parse` when sessionStorage entry is missing |
 | UsefulSoftwareCo/executor | 1 | Seal remote MCP session handles across worker replacements |
 | githubnext/pdd-kit | 1 | Add `--format json` and `--json-out` receipt summary to trust-gate |
 | sgasser/pasteguard | 1 | Keep UTF-16 surrogate pairs intact in streamed tool JSON (Anthropic) |
-| pgjones/hypercorn | 1 | Refuse excess HTTP/2 concurrent streams instead of closing connection |
 
-**Total open external PRs:** 13 + 3 + 3 + 2 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = **28 across 14 external repositories.**
+**Total open external PRs:** 13 + 3 + 3 + 2 + 2 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = **32 across 14 external repositories.**
 
 Additional open PRs exist in owned repositories (`BlazeGlitchz2/rankgun-v3` ×3, `BlazeGlitchz2/cryonex-appv2` ×2, `BlazeGlitchz2/cryonex-workspace` ×1, `BlazeGlitchz2/roblox-rank-racer` ×1) and are excluded from the external count.
 

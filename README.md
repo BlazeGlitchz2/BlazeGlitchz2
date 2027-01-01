@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://github.com/BlazeGlitchz2"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-BlazeGlitchz2-1B4965?style=flat-square&logo=github&logoColor=E9B94F" /></a>
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3ABlazeGlitchz2"><img alt="Open pull requests" src="https://img.shields.io/badge/Open_PRs-31_across_14_repos-1B4965?style=flat-square&logo=gitpullrequest&logoColor=E9B94F" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3ABlazeGlitchz2"><img alt="Open pull requests" src="https://img.shields.io/badge/Open_PRs-32_across_14_repos-1B4965?style=flat-square&logo=gitpullrequest&logoColor=E9B94F" /></a>
   <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ABlazeGlitchz2"><img alt="Merged external pull requests" src="https://img.shields.io/badge/Merged_external_PRs-15-E9B94F?style=flat-square&logo=gitmerge&logoColor=07122B" /></a>
 </p>
 
@@ -47,7 +47,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BlazeGlitchz2/BlazeGlitchz2/main/assets/oss-card-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BlazeGlitchz2/BlazeGlitchz2/main/assets/oss-card-light.svg" />
-    <img src="https://raw.githubusercontent.com/BlazeGlitchz2/BlazeGlitchz2/main/assets/oss-card-dark.svg" alt="Open-source showcase: 15 merged external pull requests, 31 active open external pull requests, 36 public repositories" width="100%" />
+    <img src="https://raw.githubusercontent.com/BlazeGlitchz2/BlazeGlitchz2/main/assets/oss-card-dark.svg" alt="Open-source showcase: 15 merged external pull requests, 32 active open external pull requests, 38 public repositories" width="100%" />
   </picture>
 </p>
 
@@ -63,24 +63,24 @@
 | **[apmantza/pi-lens](https://github.com/apmantza/pi-lens)** | 1 | [#6813](https://github.com/apmantza/pi-lens/pull/6813) `paths`: route private extension checks through `file-kinds` |
 | **[honojs/middleware](https://github.com/honojs/middleware)** | 1 | [#2425](https://github.com/honojs/middleware/pull/2425) `zod-openapi`: infer response types for numeric enum status keys |
 
-### In Review — 31 open PRs across 14 repositories
+### In Review — 32 open PRs across 14 repositories
 
 | Repository | Open | Focus |
 |---|---|---|
 | **[BuilderIO/agent-native](https://github.com/BuilderIO/agent-native/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 13 | Email redaction in public shares, symlink escape blocking, private upload URL blocking, cross-origin password sign-in rejection, CRM scope enforcement, scheduling ownership checks |
 | **[strawberry-graphql/strawberry](https://github.com/strawberry-graphql/strawberry/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 3 | Value-based DataLoader cache interface, federation entity representation coercion, reject subscriptions over plain HTTP |
-| **[TanStack/form](https://github.com/TanStack/form/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 3 | Normalize form-only global validation errors, svelte-form store bump, clear form-level `onBlur` errors on field change |
+| **[TanStack/form](https://github.com/TanStack/form/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 3 | Normalize form-only global validation errors, svelte-form store bump, clear stale sync `onBlur` errors on field change |
+| **[LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 2 | Verify release assets on redispatch and PyPI on early exits, bind login/register password storage to the active session |
+| **[pgjones/hypercorn](https://github.com/pgjones/hypercorn/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 2 | Refuse excess HTTP/2 concurrent streams instead of closing the connection; avoid crash when cancelled or reset HTTP/3 stream closes |
 | **[ossf/cve-bin-tool](https://github.com/ossf/cve-bin-tool/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Decode packed `xmlParserVersion` and ignore ABI soname |
-| **[orval-labs/orval](https://github.com/orval-labs/orval/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Preserve Angular `AbortSignal` and drop unused mutator `request` option |
+| **[orval-labs/orval](https://github.com/orval-labs/orval/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Prevent exponential blowup on cyclic and diamond `allOf` schemas in `mock` and `zod` |
 | **[FalkorDB/Auryn](https://github.com/FalkorDB/Auryn/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Resolve C#, Java, and Kotlin base types by generic arity |
 | **[dgunning/edgartools](https://github.com/dgunning/edgartools/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Exclude run-together schedule totals in BDC `PortfolioInvestments` |
-| **[apmantza/pi-lens](https://github.com/apmantza/pi-lens/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Demote missing tsconfig `extends` follow-on errors |
-| **[LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 2 | Verify release assets on redispatch and PyPI on early exits, bind login/register password storage to the active session |
+| **[rsuite/rsuite](https://github.com/rsuite/rsuite/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Pass `undefined` to dynamic bottom range shortcuts for incomplete or invalid arrays |
 | **[vuejs/router](https://github.com/vuejs/router/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Skip `JSON.parse` when a sessionStorage entry is missing |
 | **[UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Seal remote MCP session handles across worker replacements |
 | **[githubnext/pdd-kit](https://github.com/githubnext/pdd-kit/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Add `--format json` and `--json-out` receipt summary to trust-gate |
 | **[sgasser/pasteguard](https://github.com/sgasser/pasteguard/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Keep UTF-16 surrogate pairs intact in streamed tool JSON (Anthropic) |
-| **[pgjones/hypercorn](https://github.com/pgjones/hypercorn/pulls?q=is%3Apr+author%3ABlazeGlitchz2)** | 1 | Refuse excess HTTP/2 concurrent streams instead of closing the connection |
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/BlazeGlitchz2/BlazeGlitchz2/main/assets/divider.svg" alt="" width="100%" />
