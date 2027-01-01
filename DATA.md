@@ -6,15 +6,16 @@ Reference data for the profile showcase. Every PR below was checked directly aga
 
 | Stat | Value | Breakdown |
 |---|---|---|
-| Merged External PRs | **14** | orval-labs/orval ×6 · dgunning/edgartools ×2 · FalkorDB/Auryn ×2 · TanStack/virtual ×1 · ossf/cve-bin-tool ×1 · apmantza/pi-lens ×1 · honojs/middleware ×1 |
-| Active Open External PRs | **32** | across 14 external repositories (see breakdown below) |
+| Merged External PRs | **15** | orval-labs/orval ×7 · dgunning/edgartools ×2 · FalkorDB/Auryn ×2 · TanStack/virtual ×1 · ossf/cve-bin-tool ×1 · apmantza/pi-lens ×1 · honojs/middleware ×1 |
+| Active Open External PRs | **31** | across 14 external repositories (see breakdown below) |
 | Public Repositories | **36** | excluding the profile README repo (`BlazeGlitchz2/BlazeGlitchz2`); GitHub API `public_repos` returns 37 including it |
 | Focus | — | AI Agents · Security · Dev Tools · MENA & Africa |
 
-## Merged External PRs (14)
+## Merged External PRs (15)
 
 | # | Repository | PR | Title | Merged |
 |---|---|---|---|---|
+| 0 | orval-labs/orval | [#5223](https://github.com/orval-labs/orval/pull/5223) | fix(zod): render string propertyNames as record key schema | 2027-01-01 |
 | 1 | orval-labs/orval | [#5198](https://github.com/orval-labs/orval/pull/5198) | fix(zod): merge renamed allOf objects with open parts | 2026-12-31 |
 | 2 | orval-labs/orval | [#5190](https://github.com/orval-labs/orval/pull/5190) | fix(fetch): omit Content-Type for omitted optional JSON body | 2026-12-31 |
 | 3 | orval-labs/orval | [#5105](https://github.com/orval-labs/orval/pull/5105) | fix(angular): avoid helper name collisions with imported bindings | 2026-12-29 |
@@ -32,7 +33,7 @@ Reference data for the profile showcase. Every PR below was checked directly aga
 
 ### Merged PRs by Repository
 
-- **orval-labs/orval** — 6 (`#5198`, `#5190`, `#5105`, `#5090`, `#5075`, `#4957`)
+- **orval-labs/orval** — 7 (`#5223`, `#5198`, `#5190`, `#5105`, `#5090`, `#5075`, `#4957`)
 - **dgunning/edgartools** — 2 (`#2293`, `#2273`)
 - **FalkorDB/Auryn** — 2 (`#1461`, `#1427`)
 - **TanStack/virtual** — 1 (`#1513`)
@@ -40,7 +41,7 @@ Reference data for the profile showcase. Every PR below was checked directly aga
 - **apmantza/pi-lens** — 1 (`#6813`)
 - **honojs/middleware** — 1 (`#2425`)
 
-## Active Open External PRs (32)
+## Active Open External PRs (31)
 
 Open pull requests authored by `BlazeGlitchz2` in third-party repositories, grouped by repository. Themes: security, authorization, SSRF, CSRF, PII redaction, OpenSSF, TanStack, GraphQL, and AI agent tooling.
 
@@ -51,7 +52,7 @@ Open pull requests authored by `BlazeGlitchz2` in third-party repositories, grou
 | TanStack/form | 3 | Normalize form-only global validation errors; svelte-form store bump; clear form-level onBlur errors on field change |
 | LearningCircuit/local-deep-research | 2 | Verify release assets on redispatch and PyPI on early exits; bind login/register password storage to active session |
 | ossf/cve-bin-tool | 1 | Decode packed xmlParserVersion and ignore ABI soname |
-| orval-labs/orval | 2 | Preserve Angular `AbortSignal` and drop unused mutator `request` option; render string `propertyNames` as Zod record key schema |
+| orval-labs/orval | 1 | Preserve Angular `AbortSignal` and drop unused mutator `request` option |
 | FalkorDB/Auryn | 1 | Resolve C#, Java, and Kotlin base types by generic arity |
 | dgunning/edgartools | 1 | Exclude run-together schedule totals in BDC `PortfolioInvestments` |
 | apmantza/pi-lens | 1 | Demote missing tsconfig `extends` follow-on errors |
